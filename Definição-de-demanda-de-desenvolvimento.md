@@ -20,7 +20,7 @@
 #Para criar este programa primeiramente deve-se discernir quais são os problemas técnicos que possuem a maior probabilidade de ocorrer no dia a dia de um usuário normal, após isso estes problemas deverão ser categorizados e subcategorizados de modo a permitir sua separação em tópicos específicos até os mais abrangentes, ligando-os em sua camada mais rasa a um tema em comum. Após isso, estes problemas deverão ser descritos, desta vez do mais abrangente ao mais particular, de modo compreensível ao público alvo do app. Esta linguagem também deverá estar presente nas explicações de como corrigir o problema em questão. Depois destas etapas e da criação do esqueleto deste programa, as preocupações devem cair em refinar a UI e a UX, sempre levando em mente a facilidade de uso e compreensão do público-alvo.
 
 
-6. Descreva quais recursos a equipe dispõe para este desenvolvimento;
+## 6. Descreva quais recursos a equipe dispõe para este desenvolvimento;
 
 #Será disposto ferramentas para a programação de um aplicativo, com foco mobile. Logo, utilizaremos de recursos para a estruturação do Front-end: React Native, Html, CSS, Figma; e do Back-end: Javascript, mySQL(Banco de dados), Python, frameworks, servidores,. Além disso, é necessário o planejamento das funcionalidades, custos e visuais do software a partir de Wireframes, Fluxogramas e UML, e da implementação também, por plataformas como Heroku.
 
