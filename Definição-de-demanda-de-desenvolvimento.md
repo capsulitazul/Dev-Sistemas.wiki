@@ -13,7 +13,7 @@
 
 ## 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto;
 
-#Os clientes e usuários serão em sua maioria pessoas com pouco conhecimento sobre informática, os demais envolvidos nesse sistema podemos incluir técnicos no assunto, para criar os tutoriais e atender clientes e programadores/designers, para a elaboração do software de maneira amigável ao usuário.
+#Os clientes serão os contratantes do projeto, que ajudariam no financiamento da criação e os usuários serão em sua maioria pessoas com pouco conhecimento sobre informática. Os demais envolvidos nesse sistema podem ser inclusos como técnicos no assunto, para criar os tutoriais e atender clientes e programadores/designers, para a elaboração do software de maneira amigável ao usuário. Futuramente, poderia ser incrementado um recurso onde os próprios usuários sugerem soluções, que recebem votos e são guardadas na biblioteca do aplicativo.
 
 ## 5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir este produto;
 
@@ -26,7 +26,7 @@
 
 ## 7. Identifique os principais critérios de qualidade para o produto;
 
-#Os critérios de qualidade se baseiam na intuitividade do uso do aplicativo e na satisfação dos clientes quanto aos resultados. Sendo assim, bons designs de UI/UX e algoritmos que compreendam bem o caminho que o usuário indicará serão fatores essenciais.
+#Os critérios de qualidade se baseiam na intuitividade do uso do aplicativo e na satisfação dos clientes quanto aos resultados. Sendo assim, bons designs de UI/UX e algoritmos que compreendam bem o caminho que o usuário indicará serão fatores essenciais. Além disso, tempo de manutenção generoso, acessibilidade multiplataforma e suporte técnico funcional deverão ser priorizados.
 
 
 ## 8. Avalie os riscos;
