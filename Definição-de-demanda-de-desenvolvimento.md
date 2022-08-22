@@ -1,4 +1,4 @@
-## # 1. O problema ou oportunidade percebida;
+##  1. O problema ou oportunidade percebida;
 
 #A expansão da internet traz consigo mesma um aumento exponencial da complexidade da mesma, sendo assim surgem problemas que pessoas leigas quanto a internet podem acabar por não conseguir resolver ou pesquisar formas de resolver estes problemas, nesse contexto que o nosso sistema surge.
 
