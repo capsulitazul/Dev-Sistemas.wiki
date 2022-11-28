@@ -3,5 +3,6 @@
 
 
 ## Diagrama de sequência de projeto:
-![image](https://user-images.githubusercontent.com/99489563/204162134-300f54d0-dfd2-425e-9c48-3bd0f3a732ff.png)
+![image](https://user-images.githubusercontent.com/99489563/204386488-5d10ad89-da0f-4acf-b0fc-299dff64037c.png)
+
 
