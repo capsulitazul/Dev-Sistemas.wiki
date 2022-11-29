@@ -1,5 +1,6 @@
 ## Diagrama de classe projeto:
-![image](https://user-images.githubusercontent.com/99489563/204163525-42ba8256-fd32-44dc-85f4-9ee0ee846367.png)
+![image](https://user-images.githubusercontent.com/99489563/204542833-f7305e09-ddbc-441f-8937-25356642d318.png)
+
 
 
 ## Diagrama de sequência de projeto:
